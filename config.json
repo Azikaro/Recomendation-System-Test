@@ -1,0 +1,17 @@
+{
+  "num_movies": 5000,
+  "num_genres": 20,
+  "d_model": 128,
+  "movie_embedding_dim": 128,
+  "rating_embedding_dim": 128,
+  "num_attention_heads": 4,
+  "num_transformer_layers": 2,
+  "mlp_hidden_dim": 256,
+  "dropout": 0.1,
+  "max_context_movies": 10,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "epochs": 10,
+  "checkpoint_dir": "checkpoints",
+  "final_model_dir": "models/final_model"
+}

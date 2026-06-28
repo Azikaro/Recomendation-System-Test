@@ -1,0 +1,11 @@
+session_user_id,movie_id,title,rating,liked
+new_user_demo,1,Interstellar,5,1
+new_user_demo,2,The Dark Knight,5,1
+new_user_demo,3,La La Land,3,0
+new_user_demo,4,The Conjuring,1,0
+new_user_demo,5,Toy Story,4,1
+new_user_demo,6,The Grand Budapest Hotel,4,1
+new_user_demo,7,Saving Private Ryan,2,0
+new_user_demo,8,The Social Network,5,1
+new_user_demo,9,Whiplash,5,1
+new_user_demo,10,Mad Max: Fury Road,4,1

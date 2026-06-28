@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-06-28T17:19:44.073256+00:00",
+  "dataset_type": "synthetic movie recommender dataset",
+  "version": "v2_more_movies_fewer_ratings",
+  "movies": 5000,
+  "users": 3000,
+  "ratings": 119599,
+  "genres": 20,
+  "starter_movies": 10,
+  "positive_rate": 0.324542847348222,
+  "avg_ratings_per_user": 39.86633333333333,
+  "median_ratings_per_user": 36.0,
+  "avg_ratings_per_movie": 24.00622240064231,
+  "median_ratings_per_movie": 17.0,
+  "movies_with_at_least_1_rating": 4982,
+  "files": [
+    "mappings.json",
+    "movies.csv",
+    "ratings.csv",
+    "sample_new_user_10_ratings.csv",
+    "starter_movies_10.csv",
+    "test_ratings.csv",
+    "train_ratings.csv",
+    "val_ratings.csv"
+  ]
+}
